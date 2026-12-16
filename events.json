@@ -324,14 +324,7 @@
    "venue": "xfin",
    "tag": "",
    "note": "",
-   "id": "espn:401916300",
-   "tickets": [
-    {
-     "seller": "Ticketmaster",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ947",
-     "checked": "2026-12-15"
-    }
-   ]
+   "id": "espn:401916300"
   },
   {
    "date": "2026-12-16",
@@ -3036,6 +3029,24 @@
    ]
   },
   {
+   "date": "2027-03-12",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Gotham FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943830",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-njny-gotham-fc-washington-district-of-columbia-03-12-2027/event/15006589F4B5BA29",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
    "date": "2027-03-15",
    "time": "3:00 PM",
    "sport": "nhl",
@@ -3289,6 +3300,24 @@
   },
   {
    "date": "2027-03-27",
+   "time": "12:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Bay FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943819",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-bay-fc-washington-district-of-columbia-03-27-2027/event/15006589F4B9BA2B",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
    "time": "4:05 PM",
    "sport": "mlb",
    "team": "Nationals",
@@ -3427,6 +3456,24 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0E",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "time": "6:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Utah Royals",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943817",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-utah-royals-fc-washington-district-of-columbia-03-31-2027/event/15006589F4BEBA31",
      "checked": "2026-12-15"
     }
    ]
@@ -3758,6 +3805,24 @@
    ]
   },
   {
+   "date": "2027-04-30",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Chicago Stars FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943803",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-chicago-stars-fc-washington-district-of-columbia-04-30-2027/event/15006589F4C2BA35",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
    "date": "2027-05-09",
    "time": "3:00 PM",
    "sport": "nba",
@@ -3866,6 +3931,24 @@
    ]
   },
   {
+   "date": "2027-05-14",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Kansas City Current",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943762",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-kansas-city-current-washington-district-of-columbia-05-14-2027/event/15006589F4C6BA38",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
    "date": "2027-05-15",
    "time": "4:05 PM",
    "sport": "mlb",
@@ -3897,6 +3980,24 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPx",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-19",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Racing Louisville FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943741",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-racing-louisville-fc-washington-district-of-columbia-05-19-2027/event/15006589F4CBBA3F",
      "checked": "2026-12-15"
     }
    ]
@@ -4011,6 +4112,24 @@
   },
   {
    "date": "2027-05-29",
+   "time": "1:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Angel City FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943729",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-angel-city-fc-washington-district-of-columbia-05-29-2027/event/15006589F4D0BA45",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-29",
    "time": "4:05 PM",
    "sport": "mlb",
    "team": "Nationals",
@@ -4059,6 +4178,24 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-new-york-liberty-washington-district-of-columbia-06-02-2027/event/15006577E6869846",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-06",
+   "time": "4:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Houston Dash",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943722",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-houston-dash-washington-district-of-columbia-06-06-2027/event/15006589F4D4BA4B",
      "checked": "2026-12-15"
     }
    ]
@@ -4712,6 +4849,24 @@
    ]
   },
   {
+   "date": "2027-07-31",
+   "time": "1:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Denver Summit FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943698",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-denver-summit-fc-washington-district-of-columbia-07-31-2027/event/15006589F4D9BA50",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
    "date": "2027-08-03",
    "time": "6:45 PM",
    "sport": "mlb",
@@ -4833,6 +4988,24 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zz",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-13",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "North Carolina Courage",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943713",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-north-carolina-courage-washington-district-of-columbia-08-13-2027/event/15006589F4DEBA5D",
      "checked": "2026-12-15"
     }
    ]
@@ -5054,6 +5227,24 @@
    ]
   },
   {
+   "date": "2027-08-29",
+   "time": "4:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Orlando Pride",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943656",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-orlando-pride-sc-washington-district-of-columbia-08-29-2027/event/15006589F4E3BA60",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
    "date": "2027-08-30",
    "time": "6:45 PM",
    "sport": "mlb",
@@ -5157,6 +5348,24 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v-",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-05",
+   "time": "4:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Portland Thorns FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943652",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-portland-thorns-washington-district-of-columbia-09-05-2027/event/15006589F4E8BA66",
      "checked": "2026-12-15"
     }
    ]
@@ -5373,6 +5582,24 @@
   },
   {
    "date": "2027-09-24",
+   "time": "8:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Seattle Reign FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943636",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-seattle-reign-fc-washington-district-of-columbia-09-24-2027/event/15006589F4EDBA6B",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-24",
    "time": "",
    "sport": "mlb",
    "team": "Nationals",
@@ -5400,6 +5627,42 @@
    "venue": "nats",
    "tag": "",
    "note": ""
+  },
+  {
+   "date": "2027-10-16",
+   "time": "12:30 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "San Diego Wave FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943625",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-san-diego-wave-washington-district-of-columbia-10-16-2027/event/15006589F4F1BA74",
+     "checked": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-23",
+   "time": "4:00 PM",
+   "sport": "soc",
+   "team": "Washington Spirit",
+   "opponent": "Boston Legacy FC",
+   "venue": "audi",
+   "tag": "NWSL",
+   "note": "",
+   "id": "espn:401943620",
+   "tickets": [
+    {
+     "seller": "Ticketmaster",
+     "url": "https://www.ticketmaster.com/washington-spirit-vs-boston-legacy-fc-washington-district-of-columbia-10-23-2027/event/15006589F4F6BA7D",
+     "checked": "2026-12-15"
+    }
+   ]
   }
  ]
 }
