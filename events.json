@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "events": [
-  {
-   "date": "2026-12-18",
-   "time": "11:00 AM",
-   "sport": "ncaab",
-   "team": "Maryland Terrapins (W)",
-   "opponent": "UMBC",
-   "venue": "xfin",
-   "tag": "",
-   "note": "",
-   "id": "espn:401916042"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "7:00 PM",
-   "sport": "nba",
-   "team": "Wizards",
-   "opponent": "New York Knicks",
-   "venue": "cap",
-   "tag": "",
-   "note": "",
-   "id": "espn:401910135",
-   "tickets": [
-    {
-     "seller": "Ticketmaster",
-     "url": "https://www.ticketmaster.com/wizards-v-knicks-washington-district-of-columbia-12-18-2026/event/15006505D830A1DB",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "time": "12:00 PM",
@@ -203,7 +174,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-trail-blazers-washington-district-of-columbia-12-26-2026/event/15006505D83EA1EF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -221,7 +192,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-blue-jackets-washington-district-of-columbia-12-26-2026/event/150064F03616E616",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -239,7 +210,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-mcdaniel-fairfax-virginia-12-27-2026/event/1500654DA064673C",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -257,7 +228,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-oilers-washington-district-of-columbia-12-28-2026/event/150064F0361AE621",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -275,7 +246,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -304,7 +275,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-6",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -322,7 +293,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-richmond-fairfax-virginia-12-30-2026/event/1500654DA0686747",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -340,13 +311,13 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-xavier-washington-district-of-columbia-12-30-2026/event/15006531D5B90E9D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
   {
    "date": "2026-12-31",
-   "time": "",
+   "time": "1:00 PM",
    "sport": "ncaab",
    "team": "Howard Bison (M)",
    "opponent": "Bowie State",
@@ -358,7 +329,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -376,7 +347,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-spurs-washington-district-of-columbia-01-01-2027/event/15006505D843A1F6",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -438,7 +409,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-saint-washington-district-of-columbia-01-02-2027/event/1500653EE7AF2E00",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -456,7 +427,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-o",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -474,7 +445,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_f",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -492,7 +463,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-senators-women-in-sports-washington-district-of-columbia-01-02-2027/event/150064F035E9E5B9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -510,7 +481,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-villanova-washington-district-of-columbia-01-03-2027/event/1500653297687734",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -528,7 +499,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-clippers-washington-district-of-columbia-01-03-2027/event/15006505D848A1FE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -546,7 +517,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-wisconsin-herd-washington-district-of-columbia-01-04-2027/event/15006545C3388EEA",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -564,7 +535,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-maple-leafs-washington-district-of-columbia-01-04-2027/event/150064F035ECE5BE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -582,7 +553,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-lakers-washington-district-of-columbia-01-05-2027/event/15006505D84DA206",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -600,7 +571,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_4",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -629,7 +600,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-st-washington-district-of-columbia-01-06-2027/event/15006545BAF08235",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -647,7 +618,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-wisconsin-herd-washington-district-of-columbia-01-06-2027/event/15006545C33C8EF3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -665,7 +636,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-fordham-fairfax-virginia-01-06-2027/event/1500654DA0176676",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -683,7 +654,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-thunder-washington-district-of-columbia-01-07-2027/event/15006505D852A20A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -701,7 +672,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-timberwolves-washington-district-of-columbia-01-08-2027/event/15006505D857A20E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -719,7 +690,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -737,7 +708,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-creighton-washington-district-of-columbia-01-09-2027/event/150065329F7E898F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -755,7 +726,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-virginia-washington-district-of-columbia-01-09-2027/event/1500653EEF2A409B",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -806,7 +777,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-K",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -824,7 +795,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-davidson-washington-district-of-columbia-01-10-2027/event/15006545BAF68249",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -853,7 +824,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-hawks-washington-district-of-columbia-01-11-2027/event/15006505D85CA215",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -871,7 +842,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-golden-knights-ovechkin-bobblehead-washington-district-of-columbia-01-12-2027/event/150064F035F0E5C1",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -900,7 +871,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-fordham-washington-district-of-columbia-01-13-2027/event/15006545BAFB8254",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -918,7 +889,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-st-bonaventure-fairfax-virginia-01-13-2027/event/1500654DA01B6686",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -947,7 +918,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-hurricanes-country-music-night-washington-district-of-columbia-01-14-2027/event/150064F035F3E5C4",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -987,7 +958,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_p",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1005,7 +976,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-avalanche-fan-designed-rally-washington-district-of-columbia-01-16-2027/event/150064F035F7E5CA",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1023,7 +994,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-f",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1041,7 +1012,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-pacers-will-riley-designed-washington-district-of-columbia-01-17-2027/event/15006505D860A21D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1059,7 +1030,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-maine-celtics-washington-district-of-columbia-01-17-2027/event/15006545C3408EFC",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1077,7 +1048,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-george-washington-district-of-columbia-01-18-2027/event/1500653EF1AF47BF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1095,7 +1066,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-celtics-washington-district-of-columbia-01-18-2027/event/15006505D865A21F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1113,7 +1084,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-4",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1131,7 +1102,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-maine-celtics-washington-district-of-columbia-01-19-2027/event/15006545C3458F01",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1149,7 +1120,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-canadiens-pride-washington-district-of-columbia-01-19-2027/event/150064F035FAE5D1",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1167,7 +1138,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1196,7 +1167,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-virginia-washington-district-of-columbia-01-20-2027/event/15006545BB008258",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1247,7 +1218,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-windy-city-washington-district-of-columbia-01-21-2027/event/15006545C3498F04",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1265,7 +1236,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1283,7 +1254,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-windy-city-washington-district-of-columbia-01-22-2027/event/15006545C34D8F15",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1301,7 +1272,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-islanders-margaritaville-washington-district-of-columbia-01-22-2027/event/150064F035FEE5D8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1330,7 +1301,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-providence-washington-district-of-columbia-01-23-2027/event/15006532A0378AD7",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1348,7 +1319,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-loyola-chicago-fairfax-virginia-01-23-2027/event/1500654DA02066A3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1366,7 +1337,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-o",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1384,7 +1355,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-p",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1402,7 +1373,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_b",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1420,7 +1391,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-connecticut-washington-district-of-columbia-01-26-2027/event/15006532A1058CE2",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1449,7 +1420,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-richmond-washington-district-of-columbia-01-27-2027/event/1500653EF4574E86",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1478,7 +1449,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-kings-washington-district-of-columbia-01-28-2027/event/15006505D86AA228",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1496,7 +1467,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-grand-rapids-washington-district-of-columbia-01-29-2027/event/15006545C3518F1C",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1525,7 +1496,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-la-washington-district-of-columbia-01-30-2027/event/15006545BB058262",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1554,7 +1525,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-st-josephs-fairfax-virginia-01-30-2027/event/1500654DA02466AE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1572,7 +1543,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-westchester-knicks-washington-district-of-columbia-01-30-2027/event/15006545C3578F27",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1590,7 +1561,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-a",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1608,7 +1579,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-jets-alex-tuch-designed-washington-district-of-columbia-02-02-2027/event/150064F03601E5DD",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1637,7 +1608,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-duquesne-washington-district-of-columbia-02-03-2027/event/1500653EF4E44FCF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1666,7 +1637,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-depaul-washington-district-of-columbia-02-03-2027/event/15006532A29A9066",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1684,7 +1655,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-pelicans-washington-district-of-columbia-02-04-2027/event/15006505D86FA235",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1702,7 +1673,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-delaware-blue-washington-district-of-columbia-02-05-2027/event/15006545C35B8F39",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1720,7 +1691,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-george-washington-fairfax-virginia-02-06-2027/event/1500654DA02866BA",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1760,7 +1731,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-delaware-blue-washington-district-of-columbia-02-07-2027/event/15006545C35F8F42",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1800,7 +1771,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-bulls-john-thompson-jr-washington-district-of-columbia-02-08-2027/event/15006505D874A240",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1818,7 +1789,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV__",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1858,7 +1829,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-heat-washington-district-of-columbia-02-10-2027/event/15006505D87AA249",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1887,7 +1858,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-nets-washington-district-of-columbia-02-12-2027/event/15006505D87FA254",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1905,7 +1876,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-butler-washington-district-of-columbia-02-13-2027/event/15006532A53F982A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1923,7 +1894,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_-",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1941,7 +1912,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-saint-washington-district-of-columbia-02-13-2027/event/15006545BB0B826E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1970,7 +1941,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-la-washington-district-of-columbia-02-13-2027/event/1500653EF8665A3D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1988,7 +1959,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-bucks-washington-district-of-columbia-02-13-2027/event/15006505D885A257",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2006,7 +1977,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2024,7 +1995,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-mammoth-heart-health-awareness-washington-district-of-columbia-02-14-2027/event/150064F03605E5E3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2042,7 +2013,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-suns-washington-district-of-columbia-02-15-2027/event/15006505D88AA261",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2060,7 +2031,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2078,7 +2049,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-noblesville-boom-washington-district-of-columbia-02-16-2027/event/15006545C3638F53",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2096,7 +2067,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-ducks-star-wars-night-washington-district-of-columbia-02-16-2027/event/150064F03799E836",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2114,7 +2085,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-dayton-washington-district-of-columbia-02-16-2027/event/1500653EF8E45B8C",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2143,7 +2114,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-la-salle-fairfax-virginia-02-17-2027/event/1500654DA02C66BE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2161,7 +2132,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7v-3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2179,7 +2150,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-heat-cherry-blossom-sling-washington-district-of-columbia-02-17-2027/event/15006505D88FA26E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2197,7 +2168,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-noblesville-boom-washington-district-of-columbia-02-18-2027/event/15006545C3688F5E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2226,7 +2197,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-sharks-celebrating-black-history-washington-district-of-columbia-02-19-2027/event/150064F0379DE83D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2244,7 +2215,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-st-washington-district-of-columbia-02-20-2027/event/15006532A6CC9B3E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2262,7 +2233,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-george-washington-district-of-columbia-02-20-2027/event/15006545BB0F8274",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2291,7 +2262,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-predators-kids-day-washington-district-of-columbia-02-21-2027/event/150064F037A0E83F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2320,7 +2291,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-rangers-magic-gr8-ball-washington-district-of-columbia-02-23-2027/event/150064F037A4E844",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2338,7 +2309,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-womens-basketball-vs-university-washington-district-of-columbia-02-24-2027/event/15006545BB148280",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2356,7 +2327,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_x",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2385,7 +2356,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-vcu-fairfax-virginia-02-26-2027/event/1500654DA03166C3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2436,7 +2407,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-saint-washington-district-of-columbia-02-27-2027/event/1500653EFB0E6244",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2454,7 +2425,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-b",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2472,7 +2443,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7AZ0",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2490,7 +2461,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-marquette-washington-district-of-columbia-03-02-2027/event/15006532A7F89DE8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2508,7 +2479,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-hurricanes-hockey-talks-positive-washington-district-of-columbia-03-03-2027/event/150064F037A7E84E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2526,7 +2497,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/mbb-v-rhode-island-fairfax-virginia-03-03-2027/event/1500654DA03566C9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2555,7 +2526,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk-_",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2573,7 +2544,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/george-washington-mens-basketball-vs-loyola-washington-district-of-columbia-03-06-2027/event/1500653EFBC7647A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2591,7 +2562,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-jazz-aj-dybantsa-rookie-washington-district-of-columbia-03-06-2027/event/15006505D894A27A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2609,7 +2580,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvV_N",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2627,7 +2598,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-flames-salute-to-the-washington-district-of-columbia-03-09-2027/event/150064F037ABE852",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2645,7 +2616,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-gotham-fc-washington-district-of-columbia-03-12-2027/event/15006589F4B5BA29",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2663,7 +2634,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.gofevo.com/event/Capitals25220260109-1415010132",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2681,7 +2652,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-laketown-squadron-washington-district-of-columbia-03-16-2027/event/15006545DA04B360",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2699,7 +2670,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-knicks-washington-district-of-columbia-03-16-2027/event/15006505D899A27F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2717,7 +2688,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-laketown-squadron-washington-district-of-columbia-03-17-2027/event/15006545C36C8F64",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2735,7 +2706,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-islanders-go-green-washington-district-of-columbia-03-17-2027/event/150064F037B2E85E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2753,7 +2724,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-76ers-washington-district-of-columbia-03-18-2027/event/15006505D89EA284",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2771,7 +2742,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-cleveland-charge-washington-district-of-columbia-03-21-2027/event/15006545C3708F69",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2789,7 +2760,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv-Pe",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2807,7 +2778,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-cleveland-charge-washington-district-of-columbia-03-23-2027/event/15006545C3748F70",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2825,7 +2796,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-red-wings-cherry-blossom-washington-district-of-columbia-03-23-2027/event/150064F037B5E863",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2843,7 +2814,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-nuggets-cherry-blossom-snow-washington-district-of-columbia-03-24-2027/event/15006505D8A3A28A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2861,7 +2832,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb04",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2879,7 +2850,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capital-city-gogo-vs-westchester-knicks-washington-district-of-columbia-03-25-2027/event/15006545C3788F72",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2897,7 +2868,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-bruins-neuro-awareness-washington-district-of-columbia-03-26-2027/event/150064F037B9E868",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2915,7 +2886,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-bay-fc-washington-district-of-columbia-03-27-2027/event/15006589F4B9BA2B",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2933,7 +2904,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb09",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2951,7 +2922,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-warriors-washington-district-of-columbia-03-27-2027/event/15006505D8A8A28F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2969,7 +2940,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0_",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -2987,7 +2958,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-mavericks-washington-district-of-columbia-03-28-2027/event/15006505D8ACA293",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3005,7 +2976,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0N",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3023,7 +2994,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0P",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3041,7 +3012,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-blackhawks-capsfest-washington-district-of-columbia-03-30-2027/event/150064F037BCE871",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3059,7 +3030,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0E",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3077,7 +3048,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-utah-royals-fc-washington-district-of-columbia-03-31-2027/event/15006589F4BEBA31",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3095,7 +3066,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-bulls-washington-district-of-columbia-03-31-2027/event/15006505D8B1A29D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3113,7 +3084,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/wizards-v-76ers-washington-district-of-columbia-04-02-2027/event/15006505D8B6A2A6",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3131,7 +3102,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-blue-jackets-fan-appreciation-washington-district-of-columbia-04-03-2027/event/150064F037C0E877",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3149,7 +3120,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/capitals-vs-penguins-washington-district-of-columbia-04-04-2027/event/150064F037C3E886",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3167,7 +3138,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0t",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3195,7 +3166,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0s",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3213,7 +3184,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0S",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3231,7 +3202,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.gofevo.com/event/Wizards25220250918-15282603343",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3259,7 +3230,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0g",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3277,7 +3248,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0M",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3295,7 +3266,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0y",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3313,7 +3284,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPv",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3331,7 +3302,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPd",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3349,7 +3320,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPA",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3367,7 +3338,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP6",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3385,7 +3356,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPa",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3403,7 +3374,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPo",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3421,7 +3392,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-chicago-stars-fc-washington-district-of-columbia-04-30-2027/event/15006589F4C2BA35",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3439,7 +3410,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-houston-comets-washington-district-of-columbia-05-09-2027/event/15006577E66E9800",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3457,7 +3428,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPK",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3475,7 +3446,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP4",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3493,7 +3464,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3511,7 +3482,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP_",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3529,7 +3500,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-golden-state-valkyries-washington-district-of-columbia-05-14-2027/event/15006577E6749805",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3547,7 +3518,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-kansas-city-current-washington-district-of-columbia-05-14-2027/event/15006589F4C6BA38",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3565,7 +3536,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPO",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3583,7 +3554,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPx",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3601,7 +3572,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-racing-louisville-fc-washington-district-of-columbia-05-19-2027/event/15006589F4CBBA3F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3619,7 +3590,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-los-angeles-sparks-washington-district-of-columbia-05-21-2027/event/15006577E67A9819",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3637,7 +3608,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-phoenix-mercury-washington-district-of-columbia-05-23-2027/event/15006577E680982F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3655,7 +3626,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP0",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3673,7 +3644,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3691,7 +3662,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPt",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3709,7 +3680,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPs",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3727,7 +3698,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-angel-city-fc-washington-district-of-columbia-05-29-2027/event/15006589F4D0BA45",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3745,7 +3716,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPS",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3763,7 +3734,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPg",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3781,7 +3752,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-new-york-liberty-washington-district-of-columbia-06-02-2027/event/15006577E6869846",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3799,7 +3770,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-houston-dash-washington-district-of-columbia-06-06-2027/event/15006589F4D4BA4B",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3817,7 +3788,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPM",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3835,7 +3806,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPy",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3853,7 +3824,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-houston-comets-washington-district-of-columbia-06-09-2027/event/15006577E68C9856",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3871,7 +3842,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJv",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3889,7 +3860,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJe",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3907,7 +3878,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJ7",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3925,7 +3896,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJk",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3943,7 +3914,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-atlanta-dream-washington-district-of-columbia-06-17-2027/event/15006577E6929869",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3961,7 +3932,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-toronto-tempo-washington-district-of-columbia-06-19-2027/event/15006577E6989875",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3979,7 +3950,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-new-york-liberty-washington-district-of-columbia-06-21-2027/event/15006577E69E9881",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -3997,7 +3968,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4015,7 +3986,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJa",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4033,7 +4004,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-chicago-sky-washington-district-of-columbia-06-23-2027/event/15006577E6A49888",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4051,7 +4022,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJo",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4069,7 +4040,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-atlanta-dream-washington-district-of-columbia-06-25-2027/event/15006577E6AA98A1",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4087,7 +4058,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJK",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4105,7 +4076,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJf",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4123,7 +4094,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJp",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4141,7 +4112,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbJb",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4159,7 +4130,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZZ",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4177,7 +4148,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Ze",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4195,7 +4166,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-las-vegas-aces-washington-district-of-columbia-07-08-2027/event/15006577E6B098C8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4213,7 +4184,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Z7",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4231,7 +4202,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zk",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4249,7 +4220,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-seattle-storm-washington-district-of-columbia-07-10-2027/event/15006577E6B698FF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4267,7 +4238,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZF",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4285,7 +4256,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-indiana-fever-washington-district-of-columbia-07-15-2027/event/15006577E6BD9907",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4303,7 +4274,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Z8",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4321,7 +4292,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Z3",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4339,7 +4310,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zf",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4357,7 +4328,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-portland-fire-washington-district-of-columbia-07-24-2027/event/15006577E6C29912",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4375,7 +4346,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zp",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4393,7 +4364,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zb",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4411,7 +4382,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-golden-state-valkyries-washington-district-of-columbia-07-26-2027/event/15006577E6C89916",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4429,7 +4400,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZO",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4447,7 +4418,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZI",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4465,7 +4436,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-denver-summit-fc-washington-district-of-columbia-07-31-2027/event/15006589F4D9BA50",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4483,7 +4454,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zw",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4501,7 +4472,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-seattle-storm-washington-district-of-columbia-08-03-2027/event/15006577E6CE9921",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4519,7 +4490,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZV",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4537,7 +4508,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_ZU",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4555,7 +4526,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-phoenix-mercury-washington-district-of-columbia-08-10-2027/event/15006577E6D4992B",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4573,7 +4544,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-dallas-wings-washington-district-of-columbia-08-11-2027/event/15006577E6DA9932",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4591,7 +4562,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zz",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4609,7 +4580,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-north-carolina-courage-washington-district-of-columbia-08-13-2027/event/15006589F4DEBA5D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4627,7 +4598,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_Zy",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4645,7 +4616,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vv",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4663,7 +4634,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v7",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4681,7 +4652,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vk",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4699,7 +4670,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_va",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4717,7 +4688,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-las-vegas-washington-district-of-columbia-08-18-2027/event/15006577E6E1993A",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4735,7 +4706,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vo",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4753,7 +4724,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vK",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4771,7 +4742,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-dallas-wings-washington-district-of-columbia-08-27-2027/event/15006577E6E7993F",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4789,7 +4760,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vf",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4807,7 +4778,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v4",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4825,7 +4796,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-minnesota-lynx-washington-district-of-columbia-08-29-2027/event/15006577E6ED994C",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4843,7 +4814,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-orlando-pride-sc-washington-district-of-columbia-08-29-2027/event/15006589F4E3BA60",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4861,7 +4832,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vp",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4879,7 +4850,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v9",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4897,7 +4868,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vb",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4915,7 +4886,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v_",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4933,7 +4904,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vO",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4951,7 +4922,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v-",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4969,7 +4940,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-portland-thorns-washington-district-of-columbia-09-05-2027/event/15006589F4E8BA66",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -4987,7 +4958,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-toronto-tempo-washington-district-of-columbia-09-08-2027/event/15006577E6F39951",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5005,7 +4976,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vx",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5023,7 +4994,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vN",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5041,7 +5012,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-chicago-sky-washington-district-of-columbia-09-14-2027/event/15006577E6F9995C",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5059,7 +5030,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_v0",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5077,7 +5048,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vP",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5095,7 +5066,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-mystics-vs-indiana-fever-washington-district-of-columbia-09-16-2027/event/15006577E6FF9965",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5113,7 +5084,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vJ",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5131,7 +5102,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vE",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5149,7 +5120,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J_vI",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5197,7 +5168,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-seattle-reign-fc-washington-district-of-columbia-09-24-2027/event/15006589F4EDBA6B",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5245,7 +5216,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-san-diego-wave-washington-district-of-columbia-10-16-2027/event/15006589F4F1BA74",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -5263,7 +5234,7 @@
     {
      "seller": "Ticketmaster",
      "url": "https://www.ticketmaster.com/washington-spirit-vs-boston-legacy-fc-washington-district-of-columbia-10-23-2027/event/15006589F4F6BA7D",
-     "checked": "2026-12-25"
+     "checked": "2026-12-26"
     }
    ]
   }
